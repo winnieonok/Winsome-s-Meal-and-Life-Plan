@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Winsome in Bloom",
+    "slug": "winsome-in-bloom",
+    "scheme": "winsomeinbloom",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.winsomeinbloom.app",
+      "infoPlist": {
+        "NSHealthShareUsageDescription": "Winsome in Bloom reads selected activity data such as steps, exercise and workouts so you can view your personal progress."
+      }
+    },
+    "plugins": [
+      "expo-router",
+      ["@appeeky/expo-healthkit", {
+        "healthSharePermission": "Winsome in Bloom reads selected activity data, including steps, walking distance, active energy, exercise minutes and workouts, to show your personal progress.",
+        "healthUpdatePermission": "Winsome in Bloom does not write health data to Apple Health."
+      }]
+    ]
+  }
+}
